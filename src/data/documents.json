@@ -1,0 +1,77 @@
+[
+    {
+        "id": "sales-confirmation",
+        "name": "Sales Confirmation",
+        "description": "A document sent by the seller to the buyer confirming the details of a sale."
+    },
+    {
+        "id": "sales-contract",
+        "name": "Sales Contract",
+        "description": "A legal agreement between a buyer and a seller for the sale of goods."
+    },
+    {
+        "id": "proforma-invoice",
+        "name": "Proforma Invoice",
+        "description": "A preliminary bill of sale sent to buyers in advance of a shipment or delivery of goods."
+    },
+    {
+        "id": "shipment-instruction",
+        "name": "Shipment Instruction",
+        "description": "A document providing specific details and instructions for the transport of goods."
+    },
+    {
+        "id": "bill-of-lading",
+        "name": "Bill Of Lading",
+        "description": "A detailed list of a shipment of goods in the form of a receipt given by the carrier to the person consigning the goods."
+    },
+    {
+        "id": "commercial-invoice",
+        "name": "Commercial Invoice",
+        "description": "A legal document between the supplier and the customer that clearly describes the sold items, and the amount due."
+    },
+    {
+        "id": "packing-list",
+        "name": "Packing List",
+        "description": "A document that specifies the contents of each package in a shipment."
+    },
+    {
+        "id": "phyto-certificate",
+        "name": "Phyto Certificate",
+        "description": "Phytosanitary certificate used to certify that domestic plants or plant products have been inspected."
+    },
+    {
+        "id": "certificate-of-origin",
+        "name": "Certificate of Origin",
+        "description": "A document certifying that goods in an export shipment are wholly obtained, produced, manufactured or processed in a particular country."
+    },
+    {
+        "id": "fumigation-certificate",
+        "name": "Fumigation Certificate",
+        "description": "A document that confirms that all wooden packing materials in a cargo shipment have been fumigated."
+    },
+    {
+        "id": "w-q-certificate",
+        "name": "W & Q Certificate",
+        "description": "Weight and Quality certificate."
+    },
+    {
+        "id": "ectn",
+        "name": "ECTN",
+        "description": "Electronic Cargo Tracking Note, required for certain African countries."
+    },
+    {
+        "id": "shipping-bill-copy",
+        "name": "Shipping Bill Copy",
+        "description": "A copy of the main document required by the Customs Authority for the clearance of the goods for export."
+    },
+    {
+        "id": "insurance-certificate",
+        "name": "Insurance Certificate",
+        "description": "A document issued by an insurance company verifying that insurance has been obtained for a specific shipment."
+    },
+    {
+        "id": "afltoxin-ochratoxin",
+        "name": "AFLTOXIN & OCHRATOXI",
+        "description": "Certificate for Aflatoxin and Ochratoxin levels in food products."
+    }
+]

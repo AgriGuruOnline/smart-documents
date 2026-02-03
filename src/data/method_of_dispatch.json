@@ -1,0 +1,32 @@
+[
+  {
+    "id": "p1q2r3s4-t5u6-v7w8-x9y0-z1a2b3c4d5e6f",
+    "code": "SEA",
+    "full_name": "Sea Maritime",
+    "applicable": "Ocean shipping containers/vessels"
+  },
+  {
+    "id": "q2r3s4t5-u6v7-w8x9-y0z1-a2b3c4d5e6f7g",
+    "code": "RAIL",
+    "full_name": "Rail Transport",
+    "applicable": "Train freight containers/wagons"
+  },
+  {
+    "id": "r3s4t5u6-v7w8-x9y0-z1a2-b3c4d5e6f7g8h",
+    "code": "ROAD",
+    "full_name": "Road Transport",
+    "applicable": "Truck/trailer LTL/FTL"
+  },
+  {
+    "id": "s4t5u6v7-w8x9-y0z1-a2b3-c4d5e6f7g8h9i",
+    "code": "AIR",
+    "full_name": "Air Transport",
+    "applicable": "Air cargo aircraft"
+  },
+  {
+    "id": "t5u6v7w8-x9y0-z1a2-b3c4-d5e6f7g8h9i0j",
+    "code": "MAIL",
+    "full_name": "Mail/Courier",
+    "applicable": "Small parcels express delivery"
+  }
+]

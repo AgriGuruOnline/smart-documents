@@ -1,0 +1,68 @@
+[
+  {
+    "id": "a7b9c2d4-e1f5-4a8b-9c3d-2e6f7a1b5c8d",
+    "code": "EXW",
+    "full_name": "Ex Works",
+    "applicable": "Any mode"
+  },
+  {
+    "id": "b3d8e5f1-2c4a-6b9e-7d1f-3a5c8e2b6d9f",
+    "code": "FCA",
+    "full_name": "Free Carrier",
+    "applicable": "Any mode"
+  },
+  {
+    "id": "h5e2c8a7-1f4b-9d6e-3a2c-8b5f7e1d4a9c",
+    "code": "FAS",
+    "full_name": "Free Alongside Ship",
+    "applicable": "Sea/Inland Waterway"
+  },
+  {
+    "id": "i8a4f6b3-2e7d-5c1a-9f4b-6e3a8d2c7b1f",
+    "code": "FOB",
+    "full_name": "Free On Board",
+    "applicable": "Sea/Inland Waterway"
+  },
+  {
+    "id": "j3b9e1d7-5f6a-2c8e-4b1f-9a7d3e6c2b5f",
+    "code": "CFR",
+    "full_name": "Cost and Freight",
+    "applicable": "Sea/Inland Waterway (CNF alias)"
+  },
+  {
+    "id": "k6f2a5c9-8e3b-7d1f-4a9c-2b6e5f1d8a3c",
+    "code": "CIF",
+    "full_name": "Cost, Insurance and Freight",
+    "applicable": "Sea/Inland Waterway"
+  },
+  {
+    "id": "c4f2a7e9-5b1d-3c8f-4e6a-9b2d5f1c7e3a",
+    "code": "CPT",
+    "full_name": "Carriage Paid To",
+    "applicable": "Any mode"
+  },
+  {
+    "id": "d9e1b6c4-7f2a-5d8e-3b9c-6a4f1e7d2b5c",
+    "code": "CIP",
+    "full_name": "Carriage and Insurance Paid To",
+    "applicable": "Any mode"
+  },
+  {
+    "id": "f7c3b1e6-4a9d-2f5e-8c3b-1d6a9f4e2b7c",
+    "code": "DPU",
+    "full_name": "Delivered at Place Unloaded",
+    "applicable": "Any mode"
+  },
+  {
+    "id": "e2a5d8f3-9c6b-1e4a-7f2d-5b8c3a9e6d1f",
+    "code": "DAP",
+    "full_name": "Delivered At Place",
+    "applicable": "Any mode"
+  },
+  {
+    "id": "g1d9f4a2-6e3c-5b8a-9f2e-7c1d4b6a3e8f",
+    "code": "DDP",
+    "full_name": "Delivered Duty Paid",
+    "applicable": "Any mode"
+  }
+]

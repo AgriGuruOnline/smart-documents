@@ -1,0 +1,32 @@
+[
+  {
+    "id": "m1n2o3p4-q5r6-s7t8-u9v0-w1x2y3z4a5b6c",
+    "code": "BB",
+    "full_name": "Breakbulk",
+    "applicable": "Loose cargo, non-containerized"
+  },
+  {
+    "id": "n2o3p4q5-r6s7-t8u9-v0w1-x2y3z4a5b6c7d",
+    "code": "LCL",
+    "full_name": "Less than Container Load",
+    "applicable": "Shared container space"
+  },
+  {
+    "id": "o3p4q5r6-s7t8-u9v0-w1x2-y3z4a5b6c7d8e",
+    "code": "FCL",
+    "full_name": "Full Container Load",
+    "applicable": "Dedicated full container"
+  },
+  {
+    "id": "p4q5r6s7-t8u9-v0w1-x2y3-z4a5b6c7d8e9f",
+    "code": "CON",
+    "full_name": "Consolidation",
+    "applicable": "Grouped LCL into FCL"
+  },
+  {
+    "id": "q5r6s7t8-u9v0-w1x2-y3z4-a5b6c7d8e9f0g",
+    "code": "PP",
+    "full_name": "Parcel Post",
+    "applicable": "Individual small packages"
+  }
+]
